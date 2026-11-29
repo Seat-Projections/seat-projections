@@ -1085,6 +1085,526 @@
      "call": "ALP"
     }
    ]
+  },
+  {
+   "id": "6",
+   "time": "2026-11-29T10:15:57+11:00",
+   "text": "Good morning. With about 59% of votes counted, the ABC has called 59 seats: Coalition 50 (Liberal 40, Nationals 10), Greens 6 and Labor 3. Another 29 are still in doubt.\n\nOvernight, the ABC called Hastings for the Liberals, where we favoured them (95%). It also called two seats for the Liberals where we didn't: Bundoora, where we narrowly favoured Labor (48%), and Cranbourne, where we favoured One Nation (55%). Werribee, Williamstown, Broadmeadows and Prahran are back in doubt and out of the tally for now.\n\nOur forecast has picked the winning party in 52 of the 59 called seats, close to the 50 our favourites' win chances imply. The clearest pattern is One Nation. It still hasn't won a called seat, and three of our seven misses are seats where we favoured it: Cranbourne, Morwell and Ripon.",
+   "replace_calls": true,
+   "calls": [
+    {
+     "district": "Ashwood",
+     "call": "LP"
+    },
+    {
+     "district": "Bass",
+     "call": "LP"
+    },
+    {
+     "district": "Bayswater",
+     "call": "LP"
+    },
+    {
+     "district": "Bellarine",
+     "call": "LP"
+    },
+    {
+     "district": "Bendigo East",
+     "call": "NP"
+    },
+    {
+     "district": "Bendigo West",
+     "call": "NP"
+    },
+    {
+     "district": "Bentleigh",
+     "call": "LP"
+    },
+    {
+     "district": "Berwick",
+     "call": "LP"
+    },
+    {
+     "district": "Box Hill",
+     "call": "LP"
+    },
+    {
+     "district": "Brighton",
+     "call": "LP"
+    },
+    {
+     "district": "Brunswick",
+     "call": "GRN"
+    },
+    {
+     "district": "Bulleen",
+     "call": "LP"
+    },
+    {
+     "district": "Bundoora",
+     "call": "LP"
+    },
+    {
+     "district": "Carrum",
+     "call": "LP"
+    },
+    {
+     "district": "Caulfield",
+     "call": "LP"
+    },
+    {
+     "district": "Cranbourne",
+     "call": "LP"
+    },
+    {
+     "district": "Croydon",
+     "call": "LP"
+    },
+    {
+     "district": "Dandenong",
+     "call": "ALP"
+    },
+    {
+     "district": "Eildon",
+     "call": "LP"
+    },
+    {
+     "district": "Eltham",
+     "call": "LP"
+    },
+    {
+     "district": "Euroa",
+     "call": "NP"
+    },
+    {
+     "district": "Evelyn",
+     "call": "LP"
+    },
+    {
+     "district": "Footscray",
+     "call": "GRN"
+    },
+    {
+     "district": "Frankston",
+     "call": "LP"
+    },
+    {
+     "district": "Gippsland East",
+     "call": "NP"
+    },
+    {
+     "district": "Gippsland South",
+     "call": "NP"
+    },
+    {
+     "district": "Glen Waverley",
+     "call": "LP"
+    },
+    {
+     "district": "Hastings",
+     "call": "LP"
+    },
+    {
+     "district": "Hawthorn",
+     "call": "LP"
+    },
+    {
+     "district": "Kew",
+     "call": "LP"
+    },
+    {
+     "district": "Laverton",
+     "call": "ALP"
+    },
+    {
+     "district": "Lowan",
+     "call": "NP"
+    },
+    {
+     "district": "Macedon",
+     "call": "LP"
+    },
+    {
+     "district": "Malvern",
+     "call": "LP"
+    },
+    {
+     "district": "Melbourne",
+     "call": "GRN"
+    },
+    {
+     "district": "Mildura",
+     "call": "NP"
+    },
+    {
+     "district": "Monbulk",
+     "call": "LP"
+    },
+    {
+     "district": "Mordialloc",
+     "call": "LP"
+    },
+    {
+     "district": "Mornington",
+     "call": "LP"
+    },
+    {
+     "district": "Morwell",
+     "call": "NP"
+    },
+    {
+     "district": "Mulgrave",
+     "call": "LP"
+    },
+    {
+     "district": "Nepean",
+     "call": "LP"
+    },
+    {
+     "district": "Niddrie",
+     "call": "LP"
+    },
+    {
+     "district": "Northcote",
+     "call": "GRN"
+    },
+    {
+     "district": "Ovens Valley",
+     "call": "NP"
+    },
+    {
+     "district": "Pakenham",
+     "call": "LP"
+    },
+    {
+     "district": "Pascoe Vale",
+     "call": "GRN"
+    },
+    {
+     "district": "Point Cook",
+     "call": "LP"
+    },
+    {
+     "district": "Polwarth",
+     "call": "LP"
+    },
+    {
+     "district": "Richmond",
+     "call": "GRN"
+    },
+    {
+     "district": "Ringwood",
+     "call": "LP"
+    },
+    {
+     "district": "Ripon",
+     "call": "LP"
+    },
+    {
+     "district": "Rowville",
+     "call": "LP"
+    },
+    {
+     "district": "Sandringham",
+     "call": "LP"
+    },
+    {
+     "district": "Shepparton",
+     "call": "NP"
+    },
+    {
+     "district": "South Barwon",
+     "call": "LP"
+    },
+    {
+     "district": "South-West Coast",
+     "call": "LP"
+    },
+    {
+     "district": "St Albans",
+     "call": "ALP"
+    },
+    {
+     "district": "Warrandyte",
+     "call": "LP"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "time": "2026-11-29T16:25:38+11:00",
+   "text": "With about 68% of votes counted, the ABC has called 67 seats: Coalition 57 (Liberal 46, Nationals 11), Greens 7 and Labor 3. Another 21 are still in doubt.\n\nSince this morning, the ABC has called six seats we favoured: Murray Plains for the Nationals, Yan Yean, Clarinda, Wendouree and Tarneit for the Liberals, and Preston for the Greens. Tarneit (51%) and Preston (52%) were close to coin flips in our forecast.\n\nIt also called two seats we got wrong. Kalkallo went to the Liberals, where we favoured Labor (72%). Werribee is called for the Liberals again, where we narrowly favoured One Nation (40%).\n\nOur forecast has picked the winning party in 58 of the 67 called seats, close to the 55 our favourites' win chances imply. One Nation still hasn't won a called seat. Four of our nine misses are seats where we favoured it, and all four went to the Coalition: Cranbourne, Morwell, Ripon and Werribee.",
+   "replace_calls": true,
+   "calls": [
+    {
+     "district": "Ashwood",
+     "call": "LP"
+    },
+    {
+     "district": "Bass",
+     "call": "LP"
+    },
+    {
+     "district": "Bayswater",
+     "call": "LP"
+    },
+    {
+     "district": "Bellarine",
+     "call": "LP"
+    },
+    {
+     "district": "Bendigo East",
+     "call": "NP"
+    },
+    {
+     "district": "Bendigo West",
+     "call": "NP"
+    },
+    {
+     "district": "Bentleigh",
+     "call": "LP"
+    },
+    {
+     "district": "Berwick",
+     "call": "LP"
+    },
+    {
+     "district": "Box Hill",
+     "call": "LP"
+    },
+    {
+     "district": "Brighton",
+     "call": "LP"
+    },
+    {
+     "district": "Brunswick",
+     "call": "GRN"
+    },
+    {
+     "district": "Bulleen",
+     "call": "LP"
+    },
+    {
+     "district": "Bundoora",
+     "call": "LP"
+    },
+    {
+     "district": "Carrum",
+     "call": "LP"
+    },
+    {
+     "district": "Caulfield",
+     "call": "LP"
+    },
+    {
+     "district": "Clarinda",
+     "call": "LP"
+    },
+    {
+     "district": "Cranbourne",
+     "call": "LP"
+    },
+    {
+     "district": "Croydon",
+     "call": "LP"
+    },
+    {
+     "district": "Dandenong",
+     "call": "ALP"
+    },
+    {
+     "district": "Eildon",
+     "call": "LP"
+    },
+    {
+     "district": "Eltham",
+     "call": "LP"
+    },
+    {
+     "district": "Euroa",
+     "call": "NP"
+    },
+    {
+     "district": "Evelyn",
+     "call": "LP"
+    },
+    {
+     "district": "Footscray",
+     "call": "GRN"
+    },
+    {
+     "district": "Frankston",
+     "call": "LP"
+    },
+    {
+     "district": "Gippsland East",
+     "call": "NP"
+    },
+    {
+     "district": "Gippsland South",
+     "call": "NP"
+    },
+    {
+     "district": "Glen Waverley",
+     "call": "LP"
+    },
+    {
+     "district": "Hastings",
+     "call": "LP"
+    },
+    {
+     "district": "Hawthorn",
+     "call": "LP"
+    },
+    {
+     "district": "Kalkallo",
+     "call": "LP"
+    },
+    {
+     "district": "Kew",
+     "call": "LP"
+    },
+    {
+     "district": "Laverton",
+     "call": "ALP"
+    },
+    {
+     "district": "Lowan",
+     "call": "NP"
+    },
+    {
+     "district": "Macedon",
+     "call": "LP"
+    },
+    {
+     "district": "Malvern",
+     "call": "LP"
+    },
+    {
+     "district": "Melbourne",
+     "call": "GRN"
+    },
+    {
+     "district": "Mildura",
+     "call": "NP"
+    },
+    {
+     "district": "Monbulk",
+     "call": "LP"
+    },
+    {
+     "district": "Mordialloc",
+     "call": "LP"
+    },
+    {
+     "district": "Mornington",
+     "call": "LP"
+    },
+    {
+     "district": "Morwell",
+     "call": "NP"
+    },
+    {
+     "district": "Mulgrave",
+     "call": "LP"
+    },
+    {
+     "district": "Murray Plains",
+     "call": "NP"
+    },
+    {
+     "district": "Nepean",
+     "call": "LP"
+    },
+    {
+     "district": "Niddrie",
+     "call": "LP"
+    },
+    {
+     "district": "Northcote",
+     "call": "GRN"
+    },
+    {
+     "district": "Ovens Valley",
+     "call": "NP"
+    },
+    {
+     "district": "Pakenham",
+     "call": "LP"
+    },
+    {
+     "district": "Pascoe Vale",
+     "call": "GRN"
+    },
+    {
+     "district": "Point Cook",
+     "call": "LP"
+    },
+    {
+     "district": "Polwarth",
+     "call": "LP"
+    },
+    {
+     "district": "Preston",
+     "call": "GRN"
+    },
+    {
+     "district": "Richmond",
+     "call": "GRN"
+    },
+    {
+     "district": "Ringwood",
+     "call": "LP"
+    },
+    {
+     "district": "Ripon",
+     "call": "LP"
+    },
+    {
+     "district": "Rowville",
+     "call": "LP"
+    },
+    {
+     "district": "Sandringham",
+     "call": "LP"
+    },
+    {
+     "district": "Shepparton",
+     "call": "NP"
+    },
+    {
+     "district": "South Barwon",
+     "call": "LP"
+    },
+    {
+     "district": "South-West Coast",
+     "call": "LP"
+    },
+    {
+     "district": "St Albans",
+     "call": "ALP"
+    },
+    {
+     "district": "Tarneit",
+     "call": "LP"
+    },
+    {
+     "district": "Warrandyte",
+     "call": "LP"
+    },
+    {
+     "district": "Wendouree",
+     "call": "LP"
+    },
+    {
+     "district": "Werribee",
+     "call": "LP"
+    },
+    {
+     "district": "Yan Yean",
+     "call": "LP"
+    }
+   ]
   }
  ]
 }
