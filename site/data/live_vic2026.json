@@ -1605,6 +1605,634 @@
      "call": "LP"
     }
    ]
+  },
+  {
+   "id": "8",
+   "time": "2026-11-30T22:32:57+11:00",
+   "text": "One Nation has its first seat. The ABC has called Lara for One Nation, where our forecast favoured it (69%).\n\nWith about 74% of votes counted, the ABC has now called 74 seats: Coalition 63 (Liberal 52, Nationals 11), Greens 7, Labor 3 and One Nation 1. Another 14 are still in doubt.\n\nSince our last update, the ABC has also called Narracan, Sydenham and Oakleigh for the Liberals. We favoured all three, although Oakleigh was level between the Liberals and Labor (46% each). It called three more seats for the Liberals where we didn't favour them. In Geelong (39%) and Mill Park (43%), we favoured Labor. In Narre Warren North, we favoured One Nation (58%).\n\nOur forecast has picked the winning party in 62 of the 74 called seats. That's better than the 59 our favourites' win chances imply. One Nation is ahead in two seats still in doubt, Melton and Sunbury, so it could finish with one to three seats. Our forecast averaged 8.7.",
+   "replace_calls": true,
+   "calls": [
+    {
+     "district": "Ashwood",
+     "call": "LP"
+    },
+    {
+     "district": "Bass",
+     "call": "LP"
+    },
+    {
+     "district": "Bayswater",
+     "call": "LP"
+    },
+    {
+     "district": "Bellarine",
+     "call": "LP"
+    },
+    {
+     "district": "Bendigo East",
+     "call": "NP"
+    },
+    {
+     "district": "Bendigo West",
+     "call": "NP"
+    },
+    {
+     "district": "Bentleigh",
+     "call": "LP"
+    },
+    {
+     "district": "Berwick",
+     "call": "LP"
+    },
+    {
+     "district": "Box Hill",
+     "call": "LP"
+    },
+    {
+     "district": "Brighton",
+     "call": "LP"
+    },
+    {
+     "district": "Brunswick",
+     "call": "GRN"
+    },
+    {
+     "district": "Bulleen",
+     "call": "LP"
+    },
+    {
+     "district": "Bundoora",
+     "call": "LP"
+    },
+    {
+     "district": "Carrum",
+     "call": "LP"
+    },
+    {
+     "district": "Caulfield",
+     "call": "LP"
+    },
+    {
+     "district": "Clarinda",
+     "call": "LP"
+    },
+    {
+     "district": "Cranbourne",
+     "call": "LP"
+    },
+    {
+     "district": "Croydon",
+     "call": "LP"
+    },
+    {
+     "district": "Dandenong",
+     "call": "ALP"
+    },
+    {
+     "district": "Eildon",
+     "call": "LP"
+    },
+    {
+     "district": "Eltham",
+     "call": "LP"
+    },
+    {
+     "district": "Euroa",
+     "call": "NP"
+    },
+    {
+     "district": "Evelyn",
+     "call": "LP"
+    },
+    {
+     "district": "Footscray",
+     "call": "GRN"
+    },
+    {
+     "district": "Frankston",
+     "call": "LP"
+    },
+    {
+     "district": "Geelong",
+     "call": "LP"
+    },
+    {
+     "district": "Gippsland East",
+     "call": "NP"
+    },
+    {
+     "district": "Gippsland South",
+     "call": "NP"
+    },
+    {
+     "district": "Glen Waverley",
+     "call": "LP"
+    },
+    {
+     "district": "Hastings",
+     "call": "LP"
+    },
+    {
+     "district": "Hawthorn",
+     "call": "LP"
+    },
+    {
+     "district": "Kalkallo",
+     "call": "LP"
+    },
+    {
+     "district": "Kew",
+     "call": "LP"
+    },
+    {
+     "district": "Lara",
+     "call": "ON"
+    },
+    {
+     "district": "Laverton",
+     "call": "ALP"
+    },
+    {
+     "district": "Lowan",
+     "call": "NP"
+    },
+    {
+     "district": "Macedon",
+     "call": "LP"
+    },
+    {
+     "district": "Malvern",
+     "call": "LP"
+    },
+    {
+     "district": "Melbourne",
+     "call": "GRN"
+    },
+    {
+     "district": "Mildura",
+     "call": "NP"
+    },
+    {
+     "district": "Mill Park",
+     "call": "LP"
+    },
+    {
+     "district": "Monbulk",
+     "call": "LP"
+    },
+    {
+     "district": "Mordialloc",
+     "call": "LP"
+    },
+    {
+     "district": "Mornington",
+     "call": "LP"
+    },
+    {
+     "district": "Morwell",
+     "call": "NP"
+    },
+    {
+     "district": "Mulgrave",
+     "call": "LP"
+    },
+    {
+     "district": "Murray Plains",
+     "call": "NP"
+    },
+    {
+     "district": "Narracan",
+     "call": "LP"
+    },
+    {
+     "district": "Narre Warren North",
+     "call": "LP"
+    },
+    {
+     "district": "Nepean",
+     "call": "LP"
+    },
+    {
+     "district": "Niddrie",
+     "call": "LP"
+    },
+    {
+     "district": "Northcote",
+     "call": "GRN"
+    },
+    {
+     "district": "Oakleigh",
+     "call": "LP"
+    },
+    {
+     "district": "Ovens Valley",
+     "call": "NP"
+    },
+    {
+     "district": "Pakenham",
+     "call": "LP"
+    },
+    {
+     "district": "Pascoe Vale",
+     "call": "GRN"
+    },
+    {
+     "district": "Point Cook",
+     "call": "LP"
+    },
+    {
+     "district": "Polwarth",
+     "call": "LP"
+    },
+    {
+     "district": "Preston",
+     "call": "GRN"
+    },
+    {
+     "district": "Richmond",
+     "call": "GRN"
+    },
+    {
+     "district": "Ringwood",
+     "call": "LP"
+    },
+    {
+     "district": "Ripon",
+     "call": "LP"
+    },
+    {
+     "district": "Rowville",
+     "call": "LP"
+    },
+    {
+     "district": "Sandringham",
+     "call": "LP"
+    },
+    {
+     "district": "Shepparton",
+     "call": "NP"
+    },
+    {
+     "district": "South Barwon",
+     "call": "LP"
+    },
+    {
+     "district": "South-West Coast",
+     "call": "LP"
+    },
+    {
+     "district": "St Albans",
+     "call": "ALP"
+    },
+    {
+     "district": "Sydenham",
+     "call": "LP"
+    },
+    {
+     "district": "Tarneit",
+     "call": "LP"
+    },
+    {
+     "district": "Warrandyte",
+     "call": "LP"
+    },
+    {
+     "district": "Wendouree",
+     "call": "LP"
+    },
+    {
+     "district": "Werribee",
+     "call": "LP"
+    },
+    {
+     "district": "Yan Yean",
+     "call": "LP"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "time": "2026-12-01T22:07:44+11:00",
+   "text": "The ABC has called Williamstown for the Greens. Labor led there on Monday, but it has dropped to third, and its preferences put the Greens' Ben Hocking ahead of the Liberals, 54% to 46% after preferences. We favoured the Liberals there (54%), and gave the Greens only a 9% chance.\n\nWith about 74.5% of votes counted, the ABC has now called 79 seats: Coalition 67 (Liberal 56, Nationals 11), Greens 8, Labor 3 and One Nation 1. Another 9 are still in doubt.\n\nSince our last update, the ABC has also called four seats for the Liberals. We favoured them in Greenvale (69%), Kororoit (51%) and Narre Warren South (49%, ahead of One Nation at 34%). In Thomastown, we favoured Labor (58%).\n\nOur forecast has picked the winning party in 65 of the 79 called seats, a little better than the 62 our favourites' win chances imply. The Coalition's 67 called seats are already well above our forecast average of 55. It leads in five of the nine seats still in doubt, One Nation leads in Melton and Sunbury, and Labor and the Greens lead in one each.\n\nThese are ABC calls, not official results. The VEC hasn't declared any seats yet.",
+   "replace_calls": true,
+   "calls": [
+    {
+     "district": "Ashwood",
+     "call": "LP"
+    },
+    {
+     "district": "Bass",
+     "call": "LP"
+    },
+    {
+     "district": "Bayswater",
+     "call": "LP"
+    },
+    {
+     "district": "Bellarine",
+     "call": "LP"
+    },
+    {
+     "district": "Bendigo East",
+     "call": "NP"
+    },
+    {
+     "district": "Bendigo West",
+     "call": "NP"
+    },
+    {
+     "district": "Bentleigh",
+     "call": "LP"
+    },
+    {
+     "district": "Berwick",
+     "call": "LP"
+    },
+    {
+     "district": "Box Hill",
+     "call": "LP"
+    },
+    {
+     "district": "Brighton",
+     "call": "LP"
+    },
+    {
+     "district": "Brunswick",
+     "call": "GRN"
+    },
+    {
+     "district": "Bulleen",
+     "call": "LP"
+    },
+    {
+     "district": "Bundoora",
+     "call": "LP"
+    },
+    {
+     "district": "Carrum",
+     "call": "LP"
+    },
+    {
+     "district": "Caulfield",
+     "call": "LP"
+    },
+    {
+     "district": "Clarinda",
+     "call": "LP"
+    },
+    {
+     "district": "Cranbourne",
+     "call": "LP"
+    },
+    {
+     "district": "Croydon",
+     "call": "LP"
+    },
+    {
+     "district": "Dandenong",
+     "call": "ALP"
+    },
+    {
+     "district": "Eildon",
+     "call": "LP"
+    },
+    {
+     "district": "Eltham",
+     "call": "LP"
+    },
+    {
+     "district": "Euroa",
+     "call": "NP"
+    },
+    {
+     "district": "Evelyn",
+     "call": "LP"
+    },
+    {
+     "district": "Footscray",
+     "call": "GRN"
+    },
+    {
+     "district": "Frankston",
+     "call": "LP"
+    },
+    {
+     "district": "Geelong",
+     "call": "LP"
+    },
+    {
+     "district": "Gippsland East",
+     "call": "NP"
+    },
+    {
+     "district": "Gippsland South",
+     "call": "NP"
+    },
+    {
+     "district": "Glen Waverley",
+     "call": "LP"
+    },
+    {
+     "district": "Greenvale",
+     "call": "LP"
+    },
+    {
+     "district": "Hastings",
+     "call": "LP"
+    },
+    {
+     "district": "Hawthorn",
+     "call": "LP"
+    },
+    {
+     "district": "Kalkallo",
+     "call": "LP"
+    },
+    {
+     "district": "Kew",
+     "call": "LP"
+    },
+    {
+     "district": "Kororoit",
+     "call": "LP"
+    },
+    {
+     "district": "Lara",
+     "call": "ON"
+    },
+    {
+     "district": "Laverton",
+     "call": "ALP"
+    },
+    {
+     "district": "Lowan",
+     "call": "NP"
+    },
+    {
+     "district": "Macedon",
+     "call": "LP"
+    },
+    {
+     "district": "Malvern",
+     "call": "LP"
+    },
+    {
+     "district": "Melbourne",
+     "call": "GRN"
+    },
+    {
+     "district": "Mildura",
+     "call": "NP"
+    },
+    {
+     "district": "Mill Park",
+     "call": "LP"
+    },
+    {
+     "district": "Monbulk",
+     "call": "LP"
+    },
+    {
+     "district": "Mordialloc",
+     "call": "LP"
+    },
+    {
+     "district": "Mornington",
+     "call": "LP"
+    },
+    {
+     "district": "Morwell",
+     "call": "NP"
+    },
+    {
+     "district": "Mulgrave",
+     "call": "LP"
+    },
+    {
+     "district": "Murray Plains",
+     "call": "NP"
+    },
+    {
+     "district": "Narracan",
+     "call": "LP"
+    },
+    {
+     "district": "Narre Warren North",
+     "call": "LP"
+    },
+    {
+     "district": "Narre Warren South",
+     "call": "LP"
+    },
+    {
+     "district": "Nepean",
+     "call": "LP"
+    },
+    {
+     "district": "Niddrie",
+     "call": "LP"
+    },
+    {
+     "district": "Northcote",
+     "call": "GRN"
+    },
+    {
+     "district": "Oakleigh",
+     "call": "LP"
+    },
+    {
+     "district": "Ovens Valley",
+     "call": "NP"
+    },
+    {
+     "district": "Pakenham",
+     "call": "LP"
+    },
+    {
+     "district": "Pascoe Vale",
+     "call": "GRN"
+    },
+    {
+     "district": "Point Cook",
+     "call": "LP"
+    },
+    {
+     "district": "Polwarth",
+     "call": "LP"
+    },
+    {
+     "district": "Preston",
+     "call": "GRN"
+    },
+    {
+     "district": "Richmond",
+     "call": "GRN"
+    },
+    {
+     "district": "Ringwood",
+     "call": "LP"
+    },
+    {
+     "district": "Ripon",
+     "call": "LP"
+    },
+    {
+     "district": "Rowville",
+     "call": "LP"
+    },
+    {
+     "district": "Sandringham",
+     "call": "LP"
+    },
+    {
+     "district": "Shepparton",
+     "call": "NP"
+    },
+    {
+     "district": "South Barwon",
+     "call": "LP"
+    },
+    {
+     "district": "South-West Coast",
+     "call": "LP"
+    },
+    {
+     "district": "St Albans",
+     "call": "ALP"
+    },
+    {
+     "district": "Sydenham",
+     "call": "LP"
+    },
+    {
+     "district": "Tarneit",
+     "call": "LP"
+    },
+    {
+     "district": "Thomastown",
+     "call": "LP"
+    },
+    {
+     "district": "Warrandyte",
+     "call": "LP"
+    },
+    {
+     "district": "Wendouree",
+     "call": "LP"
+    },
+    {
+     "district": "Werribee",
+     "call": "LP"
+    },
+    {
+     "district": "Williamstown",
+     "call": "GRN"
+    },
+    {
+     "district": "Yan Yean",
+     "call": "LP"
+    }
+   ]
   }
  ]
 }
